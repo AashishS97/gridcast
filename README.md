@@ -7,21 +7,21 @@ target day is final. Scores are of the served, conformally calibrated forecast.
 
 ## Latest run
 
-- run at: 2026-11-30 20:21 UTC, status `ok`
+- run at: 2026-12-02 04:46 UTC, status `ok`
 - artifact: `lgbm_quantile_2026-10-01`
-- data vintage: 2026-11-30 18:00 UTC (provisional from 2026-11-01 18:00)
-- servable origins: 32, newest 2026-11-01
-- this run: 1 new forecast(s), 1 new score(s)
+- data vintage: 2026-12-02 03:00 UTC (provisional from 2026-11-03 03:00)
+- servable origins: 34, newest 2026-11-03
+- this run: 2 new forecast(s), 2 new score(s)
 
 ## Shadow evaluation so far
 
 | metric | value |
 |---|---|
-| origins scored | 31 (2026-10-01 to 2026-10-31) |
-| MAE p50 (MW) | 264.4 |
-| mean pinball (MW) | 90.9 |
-| 80% interval coverage | 80.0% (target 80%) |
-| mean interval width (MW) | 900 |
+| origins scored | 33 (2026-10-01 to 2026-11-02) |
+| MAE p50 (MW) | 261.3 |
+| mean pinball (MW) | 89.9 |
+| 80% interval coverage | 80.6% (target 80%) |
+| mean interval width (MW) | 908 |
 
 These are the served (calibrated) quantiles. For comparisons with the backtest
 and calibration-pool baselines (which are raw, pre-calibration), rolling windows
