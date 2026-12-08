@@ -357,19 +357,36 @@ run_at,family,check,subject,value,lo,hi,zone,note
 2026-12-06T16:27:50Z,data,final_gaps,load,0.0,,,green,every final day has 24 hours
 2026-12-06T16:27:50Z,data,weather_lag,temperature,6.0,,,green,newest day with temperature is 6 days old
 2026-12-07T20:52:36Z,target,shift,load_mw,807.2535397598947,-550.6377023287489,692.148033258129,amber_unprecedented,2026-10-11 to 2026-11-07; percentile 100% of 280 same-season reference windows (~10 independent)
-2026-12-07T20:52:36Z,target,support,load_mw,0.10714285714285714,,,amber,2026-10-11 to 2026-11-07; 72 of 672 hours outside the seasonal training range
+2026-12-07T20:52:36Z,target,support,load_mw,0.1071428571428571,,,amber,2026-10-11 to 2026-11-07; 72 of 672 hours outside the seasonal training range
 2026-12-07T20:52:36Z,feature,shift,temperature_2m,-3.3558678955453147,-2.106235572980996,1.7695525793147688,amber_unprecedented,2026-11-03 to 2026-11-30; percentile 0% of 273 same-season reference windows (~10 independent)
-2026-12-07T20:52:36Z,feature,support,temperature_2m,0.020833333333333332,,,green,2026-11-03 to 2026-11-30; 14 of 672 hours outside the seasonal training range
+2026-12-07T20:52:36Z,feature,support,temperature_2m,0.0208333333333333,,,green,2026-11-03 to 2026-11-30; 14 of 672 hours outside the seasonal training range
 2026-12-07T20:52:36Z,feature,shift,shortwave_radiation,8.841426651305683,-12.766016856150184,4.240215464003278,amber_unprecedented,2026-11-03 to 2026-11-30; percentile 100% of 273 same-season reference windows (~10 independent)
 2026-12-07T20:52:36Z,feature,support,shortwave_radiation,0.0,,,green,2026-11-03 to 2026-11-30; 0 of 672 hours outside the seasonal training range
 2026-12-07T20:52:36Z,feature,shift,wind_speed_10m,-3.441569140424987,-4.875761443015298,6.308711765552995,green,2026-11-03 to 2026-11-30; percentile 16% of 273 same-season reference windows (~10 independent)
-2026-12-07T20:52:36Z,feature,support,wind_speed_10m,0.044642857142857144,,,green,2026-11-03 to 2026-11-30; 30 of 672 hours outside the seasonal training range
-2026-12-07T20:52:36Z,concept,tail_rate,below p10,0.09226190476190475,0.05208333333333333,0.14285714285714285,green,nominal 10%; 28 origins
-2026-12-07T20:52:36Z,concept,tail_rate,above p90,0.11607142857142858,0.06994047619047618,0.1681547619047619,green,nominal 10%; 28 origins
-2026-12-07T20:52:36Z,concept,median_error,raw p50,134.69999999999982,76.0387499999994,192.10000000000036,green,y - raw p50; the calibration pool's median (the p50 shift) is +109.9 MW
+2026-12-07T20:52:36Z,feature,support,wind_speed_10m,0.0446428571428571,,,green,2026-11-03 to 2026-11-30; 30 of 672 hours outside the seasonal training range
+2026-12-07T20:52:36Z,concept,tail_rate,below p10,0.0922619047619047,0.0520833333333333,0.1428571428571428,green,nominal 10%; 28 origins
+2026-12-07T20:52:36Z,concept,tail_rate,above p90,0.1160714285714285,0.0699404761904761,0.1681547619047619,green,nominal 10%; 28 origins
+2026-12-07T20:52:36Z,concept,median_error,raw p50,134.69999999999982,76.0387499999994,192.1000000000004,green,y - raw p50; the calibration pool's median (the p50 shift) is +109.9 MW
 2026-12-07T20:52:36Z,data,revisions_seen,load,31.0,27.0,28.0,info,"31 day(s) revised by > 5% in the ledger; ages at revision 27-28 days, median change +13.0%"
 2026-12-07T20:52:36Z,data,late_revision,load,0.0,,,green,no day older than 29 days changed in the latest run
 2026-12-07T20:52:36Z,data,final_level,load,1.0383714056576667,,,green,mean of final days aged 30-43 / aged > 43; red below 0.85
 2026-12-07T20:52:36Z,data,provisional,load,0.8473808916654968,,,info,days aged 1-29 / final days aged 30-43: well below 1 means under-publication is active
 2026-12-07T20:52:36Z,data,final_gaps,load,0.0,,,green,every final day has 24 hours
 2026-12-07T20:52:36Z,data,weather_lag,temperature,6.0,,,green,newest day with temperature is 6 days old
+2026-12-08T19:39:03Z,target,shift,load_mw,811.7127585092946,-550.9538567924345,682.3913070237389,amber_unprecedented,2026-10-12 to 2026-11-08; percentile 100% of 279 same-season reference windows (~10 independent)
+2026-12-08T19:39:03Z,target,support,load_mw,0.10714285714285714,,,amber,2026-10-12 to 2026-11-08; 72 of 672 hours outside the seasonal training range
+2026-12-08T19:39:03Z,feature,shift,temperature_2m,-3.3177368151561692,-2.106235572980996,1.7695525793147688,amber_unprecedented,2026-11-04 to 2026-12-01; percentile 0% of 273 same-season reference windows (~10 independent)
+2026-12-08T19:39:03Z,feature,support,temperature_2m,0.020833333333333332,,,green,2026-11-04 to 2026-12-01; 14 of 672 hours outside the seasonal training range
+2026-12-08T19:39:03Z,feature,shift,shortwave_radiation,9.226702508960571,-12.23544136937132,4.240215464003278,amber_unprecedented,2026-11-04 to 2026-12-01; percentile 100% of 273 same-season reference windows (~10 independent)
+2026-12-08T19:39:03Z,feature,support,shortwave_radiation,0.0,,,green,2026-11-04 to 2026-12-01; 0 of 672 hours outside the seasonal training range
+2026-12-08T19:39:03Z,feature,shift,wind_speed_10m,-3.282811059907834,-4.940205429147465,6.308711765552995,green,2026-11-04 to 2026-12-01; percentile 18% of 273 same-season reference windows (~10 independent)
+2026-12-08T19:39:03Z,feature,support,wind_speed_10m,0.044642857142857144,,,green,2026-11-04 to 2026-12-01; 30 of 672 hours outside the seasonal training range
+2026-12-08T19:39:03Z,concept,tail_rate,below p10,0.09077380952380952,0.049107142857142856,0.14140624999999948,green,nominal 10%; 28 origins
+2026-12-08T19:39:03Z,concept,tail_rate,above p90,0.11160714285714284,0.06547619047619048,0.16220238095238096,green,nominal 10%; 28 origins
+2026-12-08T19:39:03Z,concept,median_error,raw p50,130.75,73.20000000000073,187.10000000000218,green,y - raw p50; the calibration pool's median (the p50 shift) is +109.9 MW
+2026-12-08T19:39:03Z,data,revisions_seen,load,32.0,27.0,28.0,info,"32 day(s) revised by > 5% in the ledger; ages at revision 27-28 days, median change +13.4%"
+2026-12-08T19:39:03Z,data,late_revision,load,0.0,,,green,no day older than 29 days changed in the latest run
+2026-12-08T19:39:03Z,data,final_level,load,1.0440206150551397,,,green,mean of final days aged 30-43 / aged > 43; red below 0.85
+2026-12-08T19:39:03Z,data,provisional,load,0.8524811122490782,,,info,days aged 1-29 / final days aged 30-43: well below 1 means under-publication is active
+2026-12-08T19:39:03Z,data,final_gaps,load,0.0,,,green,every final day has 24 hours
+2026-12-08T19:39:03Z,data,weather_lag,temperature,6.0,,,green,newest day with temperature is 6 days old
