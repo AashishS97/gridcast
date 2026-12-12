@@ -20,4 +20,5 @@ day,scheduled_daily,schedule_delay_min,daily_runs,daily_ok,retrain_runs,ci_runs,
 2026-12-08T00:00:00Z,True,739.3,1,True,1,0,3.1
 2026-12-09T00:00:00Z,True,915.3,1,True,1,0,2.4
 2026-12-10T00:00:00Z,False,,0,False,0,0,0.0
-2026-12-11T00:00:00Z,True,-418.7,1,False,0,0,0.1
+2026-12-11T00:00:00Z,True,-418.7,1,True,1,0,2.3
+2026-12-12T00:00:00Z,True,-401.0,1,False,0,0,0.1
