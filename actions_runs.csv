@@ -96,4 +96,6 @@ id,workflow,event,status,conclusion,created_at,run_started_at,updated_at,attempt
 48907227931,Retrain challenger,workflow_run,completed,success,2026-12-12T00:38:23Z,2026-12-12T00:38:23Z,2026-12-12T00:38:41Z,1,37d5363e3078,0.3
 49038658376,Daily shadow forecast,schedule,completed,success,2026-12-12T23:11:23Z,2026-12-12T23:11:23Z,2026-12-12T23:12:55Z,1,37d5363e3078,1.5
 49038810109,Retrain challenger,workflow_run,completed,success,2026-12-12T23:12:57Z,2026-12-12T23:12:57Z,2026-12-12T23:13:19Z,1,37d5363e3078,0.4
-49175434262,Daily shadow forecast,schedule,in_progress,,2026-12-13T22:55:18Z,2026-12-13T22:55:18Z,2026-12-13T22:55:21Z,1,37d5363e3078,0.0
+49175434262,Daily shadow forecast,schedule,completed,success,2026-12-13T22:55:18Z,2026-12-13T22:55:18Z,2026-12-13T22:56:16Z,1,37d5363e3078,1.0
+49175534882,Retrain challenger,workflow_run,completed,success,2026-12-13T22:56:18Z,2026-12-13T22:56:18Z,2026-12-13T22:56:31Z,1,37d5363e3078,0.2
+49457673940,Daily shadow forecast,schedule,in_progress,,2026-12-15T03:46:21Z,2026-12-15T03:46:21Z,2026-12-15T03:46:25Z,1,37d5363e3078,0.1
