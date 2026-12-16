@@ -1,6 +1,6 @@
 # GridCast drift and data checks
 
-Written by `gridcast.monitoring.drift` at 2026-12-16 03:00 UTC. Thresholds:
+Written by `gridcast.monitoring.drift` at 2026-12-16 18:06 UTC. Thresholds:
 `configs/monitoring.toml`. Feature and target drift compare the recent window with
 the same season in the training years (before 2026-10-01), as
 anomalies from the seasonal average; they are amber at most, because unusual
@@ -36,10 +36,10 @@ inputs are a reason to look, not evidence of worse forecasts.
 
 | check | subject | value | band | zone | note |
 |---|---|---|---|---|---|
-| revisions_seen | load | 39.0 | [27.0, 28.0] | info | 39 day(s) revised by > 5% in the ledger; ages at revision 27-28 days, median change +18.0% |
+| revisions_seen | load | 40.0 | [27.0, 28.0] | info | 40 day(s) revised by > 5% in the ledger; ages at revision 27-28 days, median change +18.9% |
 | late_revision | load | 0 |  | green | no day older than 29 days changed in the latest run |
 | final_level | load | 1.06 |  | green | mean of final days aged 30-43 / aged > 43; red below 0.85 |
-| provisional | load | 0.82 |  | info | days aged 1-29 / final days aged 30-43: well below 1 means under-publication is active |
+| provisional | load | 0.827 |  | info | days aged 1-29 / final days aged 30-43: well below 1 means under-publication is active |
 | final_gaps | load | 0 |  | green | every final day has 24 hours |
 | weather_lag | temperature | 6 |  | green | newest day with temperature is 6 days old |
 

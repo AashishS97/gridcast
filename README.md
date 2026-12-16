@@ -7,11 +7,11 @@ target day is final. Scores are of the served, conformally calibrated forecast.
 
 ## Latest run
 
-- run at: 2026-12-16 03:00 UTC, status `ok`
+- run at: 2026-12-16 18:06 UTC, status `ok`
 - artifact: `lgbm_quantile_2026-10-01`
-- data vintage: 2026-12-16 01:00 UTC (provisional from 2026-11-17 01:00)
+- data vintage: 2026-12-16 16:00 UTC (provisional from 2026-11-17 16:00)
 - servable origins: 48, newest 2026-11-17
-- this run: 1 new forecast(s), 1 new score(s)
+- this run: 0 new forecast(s), 0 new score(s)
 
 ## Shadow evaluation so far
 
