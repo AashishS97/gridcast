@@ -2,7 +2,9 @@
   "tag": "serving-2026-10-27",
   "cutoff": "2026-10-27T00:00:00+00:00",
   "artifact": "lgbm_quantile_2026-10-27",
-  "status": "trial",
+  "status": "rejected",
   "registered_at": "2026-11-26T05:45:32+00:00",
-  "code_sha": "8196b3d96bc2"
+  "code_sha": "8196b3d96bc2",
+  "closed_at": "2026-12-23T15:00:19+00:00",
+  "reason": "trial: trial ended undecided; worse on average"
 }
