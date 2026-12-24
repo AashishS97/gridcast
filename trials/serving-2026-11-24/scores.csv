@@ -1,0 +1,2 @@
+origin,n_hours,mae_p50,pinball_p10,pinball_p50,pinball_p90,pinball_mean,coverage_80,width_mean,trust_low_hours,data_as_of,scored_at
+2026-11-24T00:00:00Z,24,247.71,52.64,123.85,58.39,78.29,0.7917,736.7,24,2026-12-24T13:00:00Z,2026-12-24T14:56:01Z
