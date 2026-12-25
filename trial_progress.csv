@@ -29,3 +29,4 @@ run_at,tag,n_paired,rel_diff,rel_lo,rel_hi,champion_pinball,challenger_pinball,c
 2026-12-22T15:07:36+00:00,serving-2026-10-27,27,0.0275777792670213,-0.0195358053592506,0.0755133414381528,79.52162551440331,81.71465534979426,0.7916666666666666,green,green,wait,undecided after 27 paired origins (band -2.0% to +7.6%); trial runs to 28
 2026-12-23T15:00:18+00:00,serving-2026-10-27,28,0.012752170142086,-0.0391409209004976,0.0667336739376441,81.48045138888891,82.51950396825399,0.7886904761904762,green,green,reject,trial ended undecided; worse on average
 2026-12-24T14:56:03+00:00,serving-2026-11-24,1,,,,,,,,,wait,"1 paired origin(s), need 14"
+2026-12-25T14:54:16+00:00,serving-2026-11-24,2,,,,,,,,,wait,"2 paired origin(s), need 14"
